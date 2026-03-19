@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HyperConvert</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header id="navbar">
+    <div class="container">
+        <div id="logo">
+            <img src="favicon.ico" alt="Logo"> 
+            HyperConvert
+        </div>
+        <nav id="menu">
+            <a href="#">Home</a>
+            <a href="#nossos-servicos">Serviços</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button id="botao" onclick="document.getElementById('contato').scrollIntoView({behavior: 'smooth'})">Solicitar Orçamento</button>
+    </div>
+</header>
+
+<section id="hero" class="container">
+    <div id="texto-hero">
+        <h1>Landing Pages que Convertem Visitantes em Clientes</h1>
+        <p>Transformamos tráfego em oportunidades reais de negócio com páginas estratégicas, rápidas e otimizadas para alta performance.</p>
+        <button id="cta" onclick="document.getElementById('contato').scrollIntoView({behavior: 'smooth'})">Quero aumentar minhas vendas</button>
+    </div>
+    <div id="grafico-box">
+        <canvas id="grafico"></canvas>
+    </div>
+</section>
+
+<section id="nossos-servicos">
+    <div class="container">
+        <h2>Nossos Serviços</h2>
+        <hr class="linha-decorativa">
+        <div class="servicos-grid">
+            <div class="servico-item">
+                <h3>Criação de Landing Pages</h3>
+                <p>Desenvolvemos landing pages estratégicas com design moderno e foco em conversão.</p>
+            </div>
+            <div class="servico-item">
+                <h3>Otimização (CRO)</h3>
+                <p>Analisamos e aprimoramos páginas existentes com base em dados.</p>
+            </div>
+            <div class="servico-item">
+                <h3>Integrações</h3>
+                <p>Conectamos sua página às principais ferramentas de automação e CRM.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="secao-azul">
+    <div class="container">
+        <div class="titulo-divisor-branco"><span>Nosso Portfólio</span></div>
+        <div class="projetos-grid">
+            <div class="projeto-item">
+                <div class="mockup-vitrine">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="mockup-content"><div class="img-placeholder"></div></div>
+                </div>
+                <p>Projeto 01</p>
+            </div>
+            <div class="projeto-item">
+                <div class="mockup-vitrine">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="mockup-content"><div class="img-placeholder"></div></div>
+                </div>
+                <p>Projeto 02</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="secao-branca">
+    <div class="container stats-grid">
+        <div class="stat-box">
+            <p>Aumento de conversão</p>
+            <h2>+ 150%</h2>
+        </div>
+        <div class="stat-box">
+            <p>Leads Gerados</p>
+            <h2>2.500+</h2>
+        </div>
+    </div>
+</section>
+
+<section id="diferenciais" class="container" style="padding: 60px 0; text-align: center;">
+    <h2 style="margin-bottom: 40px; color: var(--cor-principal);">Nossos Diferenciais</h2>
+    <div class="item">📊 Performance</div>
+    <div class="item">✔️ Design Estratégico</div>
+    <div class="item">💬 Atendimento</div>
+    <div class="item">📈 Dados</div>
+</section>
+
+<section id="como-funciona">
+    <div class="container">
+        <div class="titulo-divisor"><span>Como Funciona</span></div>
+        <div class="passos-grid">
+            <div class="passo-card"><div class="icone">📋</div><p>Planejamento</p></div>
+            <div class="passo-card"><div class="icone">💡</div><p>Design</p></div>
+            <div class="passo-card"><div class="icone">⚙️</div><p>Desenvolvimento</p></div>
+            <div class="passo-card"><div class="icone">📦</div><p>Entrega</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="container">
+    <div class="contato-wrapper">
+        <div class="contato-info">
+            <h2>Vamos conversar?</h2>
+            <p>Transforme seu negócio com uma estratégia digital de alta performance.</p>
+        </div>
+        <form class="contato-form">
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="E-mail" required>
+            <textarea placeholder="Sua mensagem"></textarea>
+            <button type="submit" id="botao-proposta">Enviar Proposta</button>
+        </form>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
